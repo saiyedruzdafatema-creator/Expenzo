@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "388598630149",
+    "project_id": "expenzo-ce9fb",
+    "storage_bucket": "expenzo-ce9fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:388598630149:android:5cfeb103ecee734929d96c",
+        "android_client_info": {
+          "package_name": "com.example.expenzo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeEUZPFRf3inipXrXnkP_AiKawI9g5fqE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:388598630149:android:64aaad4cec44dc7c29d96c",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeEUZPFRf3inipXrXnkP_AiKawI9g5fqE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
